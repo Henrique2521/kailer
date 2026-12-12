@@ -6,7 +6,7 @@ Assistente de voz para Windows. Ele fica escondido no topo da tela, ouve o seu p
 
 **[Baixar o Kailer para Windows](https://github.com/Henrique2521/kailer/releases/latest/download/Kailer-Setup.exe)** (cerca de 750 MB)
 
-Funciona no Windows 10 e 11 de 64 bits. São 7 dias de teste grátis; depois, o Kailer pede a licença que vem com a compra.
+Funciona no Windows 10 e 11 de 64 bits. O Kailer precisa de licença: na primeira vez que abrir, digite o e-mail que você usou na compra.
 
 ## Como instalar
 
